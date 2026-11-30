@@ -76,6 +76,12 @@ paths:
                 format:
                   type: string
                   description: Output image format
+                fullPage:
+                  type: boolean
+                  description: >-
+                    Capture the whole page instead of cropping at the viewport
+                    height, so a long receipt, invoice or report comes back
+                    complete (default: false)
               required:
                 - html
 components:
