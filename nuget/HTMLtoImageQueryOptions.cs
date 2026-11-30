@@ -33,5 +33,11 @@ namespace APIVerve.API.HTMLtoImage
         /// </summary>
         [JsonProperty("format")]
         public string Format { get; set; }
+
+        /// <summary>
+        /// Capture the whole page instead of cropping at the viewport height, so a long receipt, invoice or report comes back complete (default: false)
+        /// </summary>
+        [JsonProperty("fullPage")]
+        public bool? FullPage { get; set; }
     }
 }

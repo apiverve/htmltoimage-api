@@ -70,7 +70,8 @@ namespace APIVerve.API.HTMLtoImage
             { "html", new ValidationRule { Type = "string", Required = true, MaxLength = 500000 } },
             { "width", new ValidationRule { Type = "integer", Required = false, Min = 100, Max = 3840 } },
             { "height", new ValidationRule { Type = "integer", Required = false, Min = 100, Max = 2160 } },
-            { "format", new ValidationRule { Type = "string", Required = false } }
+            { "format", new ValidationRule { Type = "string", Required = false } },
+            { "fullPage", new ValidationRule { Type = "boolean", Required = false } }
         };
 
         /// <summary>Format validation patterns</summary>
