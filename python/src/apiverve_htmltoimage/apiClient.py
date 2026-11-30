@@ -27,7 +27,8 @@ class HtmltoimageAPIClient:
         "html": {"type": "string", "required": True, "maxLength": 500000},
         "width": {"type": "integer", "required": False, "min": 100, "max": 3840, "default": 1280},
         "height": {"type": "integer", "required": False, "min": 100, "max": 2160, "default": 800},
-        "format": {"type": "string", "required": False, "default": "png"}
+        "format": {"type": "string", "required": False, "default": "png"},
+        "fullPage": {"type": "boolean", "required": False, "default": False}
     }
 
     # Format validation patterns
