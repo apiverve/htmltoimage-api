@@ -53,6 +53,7 @@ final _formatPatterns = {
 /// * [width] - Image width in pixels [min: 100, max: 3840]
 /// * [height] - Image height in pixels [min: 100, max: 2160]
 /// * [format] - Output image format
+/// * [fullPage] - Capture the whole page instead of cropping at the viewport height, so a long receipt, invoice or report comes back complete (default: false)
 class HtmltoimageClient {
   final String apiKey;
   final String baseUrl;
@@ -64,6 +65,7 @@ class HtmltoimageClient {
     'width': ValidationRule(type: 'integer', required: false, min: 100, max: 3840),
     'height': ValidationRule(type: 'integer', required: false, min: 100, max: 2160),
     'format': ValidationRule(type: 'string', required: false),
+    'fullPage': ValidationRule(type: 'boolean', required: false),
   };
 
   HtmltoimageClient(this.apiKey, {
